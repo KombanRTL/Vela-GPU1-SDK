@@ -6,9 +6,9 @@ Free C++ driver, SPI register datasheet, and simulation waveforms for Vela-GPU1 
 
 **Vela-GPU1** is a synthesizable Verilog RTL peripheral core that turns any FPGA into a 12-bit (4,096-color) 2D retro graphics and dual-channel chiptune sound processor controlled over a simple 3-wire SPI bus.
 
-👉 **[Download the Full Synthesizable Verilog RTL Core ($5 on itch.io)](https://itch.io)**
+👉 **[Download the Full Synthesizable Verilog RTL Core ($5 on itch.io)
+(https://kombanrtl.itch.io/vela-gpu1)
 
-## Hardware Architecture
 * **12-Bit RGB VGA Engine (4,096 Colors):** Hardware-timed VGA sync generator (`vga_hsync`, `vga_vsync`) with clean blanking and programmable background color.
 * **8 Hardware Sprites:** Individually enable/disable sprites (`spr_en`) and update X/Y positions in real time over SPI.
 * **2-Channel Chiptune Audio Synth:** Dual square-wave audio channels (`ch0`, `ch1`) with 16-bit frequency period dividers and independent enable controls.
